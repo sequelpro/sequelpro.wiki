@@ -6,11 +6,12 @@ We can still support 10.6 at no cost with this release and probably should drop 
 
 # Schedule
 TODO
+
 | Date     | What?                                                                 |
 |----------|-----------------------------------------------------------------------|
 |          | Feature lockdown, beta release, request translators to update stuff   |
 | +3 weeks | Critical bug fixes, release candidate, check translation completeness |
-| +2 weeks | Release (if RC everything goes well)                                  |
+| +2 weeks | Release (if RC goes well)                                             |
 
 # Who does what?
 | What?                                                       | Who?  |
