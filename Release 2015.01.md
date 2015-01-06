@@ -18,7 +18,7 @@ TODO
 |-------------------------------------------------------------|-------|
 | Official build                                              |       |
 | Pinging translators                                         | Max   |
-| Beta/RC/Release PR (Twitter, Website, Version Update sites) |       |
+| Beta/RC/Release PR (Twitter, Website, Version Update sites) | Matt  |
 
 ## Main "Selling Points"
 * 10.10 Compatibility
