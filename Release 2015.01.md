@@ -22,6 +22,7 @@ TODO
 
 ## Main "Selling Points"
 * 10.10 Compatibility
+* Last release to support 10.6
 * Improved Stability (?)
 * Tab Colors (rather basic though)
 
