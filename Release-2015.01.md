@@ -43,6 +43,7 @@ We can still support 10.6 at no cost with this release and probably should drop 
   * Can now use **SHA-256** client certificates with TLS connections (#2071)
   * **SSL2.0/3.0** connections are no longer supported, upgrade to TLS.
 * Favorites can now have a color ()
+* Allow to select a custom SSH binary (which we totally do **not** support, but hey, a feature is a feature)
 * Fixed a case where Sequel Pro was not able to handle invalid characters for the selected charset (#1207) (Thanks to @liuteng)
 * Updated look for OS X Yosemite 10.10
   * Fixed the cog menus positioning being off
