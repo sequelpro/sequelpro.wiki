@@ -60,7 +60,7 @@ We can still support 10.6 at no cost with this release and probably should drop 
   * Replaced boxed integers, bools with ObjC literals
   * Updated some code to use `NS_ENUM`
   * Fixed lots of clang compiler warnings
-* SSH Forwarding did not work with **OpenSSL 6.7** and newer (#2050) (Thanks to @chn42)
+* SSH Forwarding did not work with **OpenSSH 6.7** and newer (#2050) (Thanks to @chn42)
 * Fixed a crash when selecting an SSH key (#2042)
 * Fixed a crash related to "Display binary data as hex" and closed tabs
 * Updated copyrights to 2015
