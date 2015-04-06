@@ -2,7 +2,7 @@
 1.1 seems appropriate.
 
 We can still support 10.6 at no cost with this release and probably should drop it right afterwards.
-* What about 10.7? /dmoagx
+* I think we should drop 10.7 too along with 10.6. 10.8 introduced some features worth it. -- @dmoagx
 
 ## Schedule
 **TODO**
@@ -22,7 +22,7 @@ We can still support 10.6 at no cost with this release and probably should drop 
 
 ## Main "Selling Points"
 * 10.10 Compatibility
-* Last release to support 10.6
+* Last release to support 10.6, 10.7
 * Improved Stability (?)
 * Tab Colors (rather basic though)
 
