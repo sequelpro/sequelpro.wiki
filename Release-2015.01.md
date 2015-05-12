@@ -9,8 +9,10 @@ We can still support 10.6 at no cost with this release and probably should drop 
 
 | Date     | What?                                                                 |
 |----------|-----------------------------------------------------------------------|
-|          | Feature lockdown, beta release, request translators to update stuff   |
-| +3 weeks | Critical bug fixes, release candidate, check translation completeness |
+| Done     | ~~Feature lockdown~~                                                  |
+| ASAP     | beta release, request translators to update stuff                     |
+| ?        | Wait for DE, JP, RU, SE, ES, PT, FR translations to be complete       |
+| ASAP     | release candidate with translations and any bug fixes                 |
 | +2 weeks | Release (if RC goes well)                                             |
 
 ## Who does what?
