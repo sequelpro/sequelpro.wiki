@@ -28,7 +28,7 @@ We can still support 10.6 at no cost with this release and probably should drop 
 * Hi DPI/Retina screen support
 
 ## Open Issues
-* \#1857: The conflicting keyboard combination needs to be changed before release
+* ~~\#1857: The conflicting keyboard combination needs to be changed before release~~ _Fixed_
 * ~~\#1876: Editing a field in HEX mode will cause data loss!~~ _Issue moved back by disabling editing in Hex mode._
 * Bugs labeled with [OSXVersion-10.10](https://github.com/sequelpro/sequelpro/labels/OSXVersion-10.10)
   * \#1970: Code signature
