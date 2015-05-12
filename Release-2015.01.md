@@ -39,12 +39,15 @@ We can still support 10.6 at no cost with this release and probably should drop 
 
 ## Changelog
 
+Based on 6afd5253d3162c67012fcf835183a5de0f19b05c
+
 ### New Features
 
 * Favorites can now have a color (eg, RED for production databases)
 * Updated **mysql client libraries** to **5.5.42**
   * Can now use **SHA-256** client certificates with TLS connections (#2071)
   * **SSL2.0/3.0** connections are no longer supported, upgrade to TLS.
+  * Preferred cipher suites can now be configured in Preferences. 
 * `utf8mb4` can now be selected as connection encoding
   * `utf8mb4` is now also put at the top of charset lists (along with `utf8`)
 * Emoji are now correctly supported in the query editor 🎉 (#2044)
@@ -61,6 +64,7 @@ We can still support 10.6 at no cost with this release and probably should drop 
 
 ### Improvements
 
+* Favorite groups can now be exported and imported again
 * Improved support for HiDPI (Retina) screens
 * Updated look for OS X Yosemite 10.10
   * Fixed the cog menus positioning being off
@@ -79,6 +83,8 @@ We can still support 10.6 at no cost with this release and probably should drop 
 
 ### Fixes
 
+* Fixed an issue where copying text from the query console could result in an exception in some scenarios (#2111)
+* Fixed tooltips being placed on the wrong screen in some multi-monitor setups
 * Fixed a case where Sequel Pro was not able to handle invalid characters for the selected charset (#1207) (Thanks to @liuteng)
 * Partly fixed an issue where the SSH inputs might be cut off on the connect screen
 * Fixed some runtime console warnings which were caused by changing the interface files 
