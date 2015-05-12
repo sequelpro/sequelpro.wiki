@@ -83,6 +83,7 @@ Based on 6afd5253d3162c67012fcf835183a5de0f19b05c
 
 ### Fixes
 
+* Fixed helpful messages for FK creation errors no longer being shown for MySQL 5.5+
 * Fixed an issue where copying text from the query console could result in an exception in some scenarios (#2111)
 * Fixed tooltips being placed on the wrong screen in some multi-monitor setups
 * Fixed a case where Sequel Pro was not able to handle invalid characters for the selected charset (#1207) (Thanks to @liuteng)
