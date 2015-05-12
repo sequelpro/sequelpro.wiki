@@ -14,11 +14,11 @@ We can still support 10.6 at no cost with this release and probably should drop 
 | +2 weeks | Release (if RC goes well)                                             |
 
 ## Who does what?
-| What?                                                       | Who?  |
-|-------------------------------------------------------------|-------|
-| Official build                                              |       |
-| Pinging translators                                         | Max   |
-| Beta/RC/Release PR (Twitter, Website, Version Update sites) | Matt  |
+| What?                                                       | Who?              |
+|-------------------------------------------------------------|-------------------|
+| Official build                                              |                   |
+| Pinging translators                                         | Max               |
+| Beta/RC/Release PR (Twitter, Website, Version Update sites) | Abhi (And Matt?)  |
 
 ## Main "Selling Points"
 * 10.10 Compatibility
