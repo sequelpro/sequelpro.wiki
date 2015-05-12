@@ -28,10 +28,10 @@ We can still support 10.6 at no cost with this release and probably should drop 
 
 ## Open Issues
 * \#1857: The conflicting keyboard combination needs to be changed before release
-* ~~\#1876: Editing a field in HEX mode will cause data loss!~~ Issue moved back by disabling editing in Hex mode.
+* ~~\#1876: Editing a field in HEX mode will cause data loss!~~ _Issue moved back by disabling editing in Hex mode._
 * Bugs labeled with [OSXVersion-10.10](https://github.com/sequelpro/sequelpro/labels/OSXVersion-10.10)
-  * Code signature
-  * ~~Half-broken localization~~ Fixed.
+  * \#1970: Code signature
+  * ~~Half-broken localization~~ _Fixed._
 * Bugs marked with [milestone 1.1](https://github.com/sequelpro/sequelpro/milestones/1.1)
   * I'd say we can move those to the next release /dmoagx
 * Gather changelog
