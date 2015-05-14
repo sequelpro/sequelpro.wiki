@@ -39,7 +39,7 @@ We can still support 10.6 at no cost with this release and probably should drop 
   * ~~Half-broken localization~~ _Fixed._
 * Bugs marked with [milestone 1.1](https://github.com/sequelpro/sequelpro/milestones/1.1)
   * I'd say we can move those to the next release /dmoagx
-* Gather changelog
+* ~~Gather changelog~~ _Complete_
 
 ## Changelog
 
@@ -87,6 +87,7 @@ Based on 6afd5253d3162c67012fcf835183a5de0f19b05c
 
 ### Fixes
 
+* Fixed a data corruption issue when editing custom query results and certain conditions were met (#2113)
 * Fixed helpful messages for FK creation errors no longer being shown for MySQL 5.5+
 * Fixed an issue where copying text from the query console could result in an exception in some scenarios (#2111)
 * Fixed tooltips being placed on the wrong screen in some multi-monitor setups
