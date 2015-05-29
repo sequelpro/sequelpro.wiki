@@ -7,3 +7,7 @@
   * Change file exchange format to XLIFF (?)
 * Switch to Auto-Layout
 * Switch to ARC
+* `NSRegularExpression` instead of RegexKitLite (?)
+
+<https://developer.apple.com/library/mac/releasenotes/MacOSX/WhatsNewInOSX/Articles/MacOSX10_8.html>
+<https://developer.apple.com/library/mac/releasenotes/MacOSX/WhatsNewInOSX/Articles/MacOSX10_7.html>
