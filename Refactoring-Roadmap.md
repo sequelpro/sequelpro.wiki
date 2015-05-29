@@ -8,6 +8,7 @@
 * Switch to Auto-Layout
 * Switch to ARC
 * `NSRegularExpression` instead of RegexKitLite (?)
+* Put MySQL in xpc helper (?)
 
 <https://developer.apple.com/library/mac/releasenotes/MacOSX/WhatsNewInOSX/Articles/MacOSX10_8.html>
 <https://developer.apple.com/library/mac/releasenotes/MacOSX/WhatsNewInOSX/Articles/MacOSX10_7.html>
