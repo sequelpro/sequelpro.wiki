@@ -7,15 +7,15 @@ We can still support 10.6 at no cost with this release and probably should drop 
 ## Schedule
 **TODO**
 
-| Date     | What?                                                                 |
-|----------|-----------------------------------------------------------------------|
-| Done     | ~~Feature lockdown~~                                                  |
-| ASAP     | beta release, request translators to update stuff                     |
-| ASAP     | manually apply patch from MAMP developer (ref email to Abhi 2015-05-14|
-| ?        | Wait for DE, JP, RU, SE, ES, PT, FR translations to be complete       |
-| ASAP     | release candidate with translations and any bug fixes                 |
-| +2 weeks | Release (if RC goes well)                                             |
-|          | Notify Andreas at MAMP that we've released the update                 |
+| Date          | What?                                                                 |
+|---------------|-----------------------------------------------------------------------|
+| Done          | ~~Feature lockdown~~                                                  |
+| Done          | beta release, request translators to update stuff                     |
+| ASAP          | manually apply patch from MAMP developer (ref email to Abhi 2015-05-14|
+| max. 26.06.15 | Wait for DE, JP, RU, SE, ES, PT, FR translations to be complete       |
+| ASAP          | release candidate with translations and any bug fixes                 |
+| +2 weeks      | Release (if RC goes well)                                             |
+|               | Notify Andreas at MAMP that we've released the update                 |
 
 ## Who does what?
 | What?                                                       | Who?              |
@@ -87,6 +87,7 @@ Based on 6afd5253d3162c67012fcf835183a5de0f19b05c
 
 ### Fixes
 
+* Fixed an issue with resetting auto_increment to a value > 1000 (#2130)
 * Fixed a data corruption issue when editing custom query results and certain conditions were met (#2113)
 * Fixed helpful messages for FK creation errors no longer being shown for MySQL 5.5+
 * Fixed an issue where copying text from the query console could result in an exception in some scenarios (#2111)
