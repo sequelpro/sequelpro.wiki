@@ -87,6 +87,7 @@ Based on 6afd5253d3162c67012fcf835183a5de0f19b05c
 
 ### Fixes
 
+* Fixed a rare crash when SSH connections failed (caused by a race condition) (fixes #2132)
 * Fixed an issue with resetting auto_increment to a value > 1000 (#2130)
 * Fixed a data corruption issue when editing custom query results and certain conditions were met (#2113)
 * Fixed helpful messages for FK creation errors no longer being shown for MySQL 5.5+
