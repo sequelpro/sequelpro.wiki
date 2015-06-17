@@ -87,6 +87,9 @@ Based on 6afd5253d3162c67012fcf835183a5de0f19b05c
 
 ### Fixes
 
+* Fix an exception when no database was selected and the user tried to export a query result with the "database" file name token (fixes #2145)
+* Fix a crash when displaying the server process list (fixes #2114)
+* Fix a popular exception when a user tried to edit a field with a lost connection and then chose "disconnect" when Sequel Pro asks to reconnect (fixes #2137)
 * Fixed a rare crash when SSH connections failed (caused by a race condition) (fixes #2132)
 * Fixed an issue with resetting auto_increment to a value > 1000 (#2130)
 * Fixed a data corruption issue when editing custom query results and certain conditions were met (#2113)
