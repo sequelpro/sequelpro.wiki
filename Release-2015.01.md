@@ -43,7 +43,7 @@ We can still support 10.6 at no cost with this release and probably should drop 
 
 ## Changelog
 
-Based on 33539b983532720eede12768fc5a32c6dabb3ca8
+Based on 3b39f3bdd7e0f54de8f45623f1ae980729491cbe
 
 ### New Features
 
@@ -87,6 +87,10 @@ Based on 33539b983532720eede12768fc5a32c6dabb3ca8
 
 ### Fixes
 
+* Fix an exception when trying to remove a query favorite via its context menu (fixes #2161)
+* Fix a rare exception when opening a session via "Open Recent"
+* Fix an exception when trying to sort favorites by "host" or "type" while groups are present (fixes #2151)
+* Fix a crash when the database popup was removed from the toolbar (fixes #2147)
 * Fix an exception when no database was selected and the user tried to export a query result with the "database" file name token (fixes #2145)
 * Fix a crash when displaying the server process list (fixes #2114)
 * Fix a popular exception when a user tried to edit a field with a lost connection and then chose "disconnect" when Sequel Pro asks to reconnect (fixes #2137)
@@ -131,10 +135,11 @@ Based on 33539b983532720eede12768fc5a32c6dabb3ca8
 * Fixed an issue with row counts when reloading tables (#1789,#1788,#1787)
 * Fixed a hang when there was a query error (#1783)
 * Fixed an issue with graphic artifacts on certain graphic cards and reduced CPU usage along the way (#1678)
-* Fixed hangs when adding columns to large tables after the table has beeen viewed already (#1710)
+* Fixed hangs when adding columns to large tables after the table has been viewed already (#1710)
 
 ### More
 
+* Field Editor now uses the newer "find bar" instead of the "find panel" on supported OS X versions (#2148)
 * Allow to select a custom SSH binary (which we totally do **not** support, but hey, a feature is a feature) (#2083)
 * General code refactoring
   * Unified some duplicate code
