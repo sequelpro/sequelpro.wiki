@@ -87,6 +87,7 @@ Based on 3b39f3bdd7e0f54de8f45623f1ae980729491cbe
 
 ### Fixes
 
+* Fix an issue where LIKE filters were changed to BINARY if reloading a table via cmd+R (fixes #2179)
 * Fix an exception when trying to remove a query favorite via its context menu (fixes #2161)
 * Fix a rare exception when opening a session via "Open Recent"
 * Fix an exception when trying to sort favorites by "host" or "type" while groups are present (fixes #2151)
