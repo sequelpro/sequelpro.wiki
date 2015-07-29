@@ -87,6 +87,7 @@ Based on 3b39f3bdd7e0f54de8f45623f1ae980729491cbe
 
 ### Fixes
 
+* Fix an issue where Sequel Pro added a NUL byte to the end of every query (fixes #2184)
 * Fix an issue where LIKE filters were changed to BINARY if reloading a table via cmd+R (fixes #2179)
 * Fix an exception when trying to remove a query favorite via its context menu (fixes #2161)
 * Fix a rare exception when opening a session via "Open Recent"
