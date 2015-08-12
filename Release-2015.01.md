@@ -12,8 +12,9 @@ We can still support 10.6 at no cost with this release and probably should drop 
 | Done          | ~~Feature lockdown~~                                                  |
 | Done          | beta release, request translators to update stuff                     |
 | ASAP          | manually apply patch from MAMP developer (ref email to Abhi 2015-05-14|
+| Done 06.06.15 | release candidate with translations and any bug fixes                 |
 | max. 26.06.15 | Wait for DE, JP, RU, SE, ES, PT, FR translations to be complete       |
-| ASAP          | release candidate with translations and any bug fixes                 |
+|               | RC2 with bugfixes                                                     |
 | +2 weeks      | Release (if RC goes well)                                             |
 |               | Notify Andreas at MAMP that we've released the update                 |
 
