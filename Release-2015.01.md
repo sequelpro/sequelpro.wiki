@@ -43,7 +43,7 @@ We can still support 10.6 at no cost with this release and probably should drop 
 
 ## Changelog
 
-Based on 3b39f3bdd7e0f54de8f45623f1ae980729491cbe
+Based on 0d0f362d2e906b6b4cdf7e23ba2155a2afcce440
 
 ### New Features
 
@@ -87,6 +87,7 @@ Based on 3b39f3bdd7e0f54de8f45623f1ae980729491cbe
 
 ### Fixes
 
+* Disable "smart" substitutions for field editor sheet (fixes #2154)
 * Fix an issue where Sequel Pro added a NUL byte to the end of every query (fixes #2184)
 * Fix an issue where LIKE filters were changed to BINARY if reloading a table via cmd+R (fixes #2179)
 * Fix an exception when trying to remove a query favorite via its context menu (fixes #2161)
