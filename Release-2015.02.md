@@ -1,10 +1,16 @@
-This will be a bug fix follow-up on 1.1
+This will be a bug fix follow-up on 1.1.
 
 # Naming
 
 Probably 1.1.1
 
+# Schedule
+
+Pretty soon™
+
 # Changelog
+See branch [1.1.x](https://github.com/sequelpro/sequelpro/tree/1.1.x) 
+
 * 🚒 **Fix broken display of BIT fields (#2254)**
 * Fix a concurrent modification exception that could occur when duplicating a database
 * Fix an exception when changing the tab indentation while the Bundle Editor is open (fixes #2246)
