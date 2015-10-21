@@ -22,3 +22,4 @@ See branch [1.1.x](https://github.com/sequelpro/sequelpro/tree/1.1.x)
 * Fix a random crash that accounted for 50% of crashes (#2126)
 * Fix a crash that could occur when closing a window from fullscreen mode on 10.11
 * Fix one cause of a popular crash involving alert dialogs (part of #2297)
+* Fix bundle commands no longer working in popup field editor (and possibly other situations) (#2299)
