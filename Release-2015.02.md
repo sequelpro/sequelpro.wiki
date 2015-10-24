@@ -23,3 +23,4 @@ See branch [1.1.x](https://github.com/sequelpro/sequelpro/tree/1.1.x)
 * Fix a crash that could occur when closing a window from fullscreen mode on 10.11
 * Fix one cause of a popular crash involving alert dialogs (part of #2297)
 * Fix bundle commands no longer working in popup field editor (and possibly other situations) (#2299)
+* Fix table name token not being used in SQL exports even when only one table is selected (#1858)
