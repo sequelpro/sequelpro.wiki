@@ -28,3 +28,4 @@ See branch [1.1.x](https://github.com/sequelpro/sequelpro/tree/1.1.x)
 * Fix an issue where Sequel Pro would throw an exception when connecting to a mysql server that was in limbo after an update (i.e. someone did forget to run `mysql_upgrade`)  (#2302)
 * 🍭 **50% less crashes!** (aka Fix a random crash involving `_scrollViewDidChangeBounds`) (#2126)
 * Fix an exception on 10.11 when trying to install an SP update while a modal dialog is displayed
+* Fix an issue on 10.11 where only one .SPF file could be opened in some cases  (#2294)
