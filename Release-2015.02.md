@@ -2,11 +2,12 @@ This will be a bug fix follow-up on 1.1.
 
 # Naming
 
-Probably 1.1.1
+1.1.1
 
 # Schedule
 
-Pretty soon™
+ * Release Candidate 2015-11-17.
+ * 1.1.1 has has diverged from master a fair bit, so needs a week or so of testing.
 
 # Changelog
 See branch [1.1.x](https://github.com/sequelpro/sequelpro/tree/1.1.x) 
