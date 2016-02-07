@@ -19,7 +19,7 @@ See branch [1.1.x](https://github.com/sequelpro/sequelpro/tree/1.1.x)
 * 🚑 **Fix broken SQL Export of BIT fields (#2262)**
 * Fix broken keychain access with SSH on 10.6 (#2268)
 * Fix connection view input fields accepting multi-line input (#2269)
-* Fix Edit Trigger sheet no working correctly in many localized versions (#2289)
+* Fix Edit Trigger sheet not working correctly in many localized versions (#2289)
 * Fix a crash that could occur when closing a window from fullscreen mode on 10.11
 * Fix one cause of a popular crash involving alert dialogs (part of #2297)
 * Fix bundle commands no longer working in popup field editor (and possibly other situations) (#2299)
