@@ -1,4 +1,4 @@
-This will be a bug fix follow-up on 1.1.
+This will be a bug fix follow-up on 1.1.0.1
 
 # Naming
 
