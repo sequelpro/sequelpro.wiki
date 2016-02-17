@@ -33,3 +33,7 @@ See branch [1.1.x](https://github.com/sequelpro/sequelpro/tree/1.1.x)
 * Improve charset detection for Sphinx (#2384)
 * Fix an issue where copying the contents of a TEXT/BLOB field from a custom query result may not contain all data if keyboard navigation was used (#2283)
 * Fix a random crash because of an internal issue handling multi threaded connections (`Attempted to connect a connection that is not disconnected`) (#2353)
+
+## 1.1.1 RC2
+* Fix a false positive malware warning (#2405)
+* Fix an issue where autocompletion in query editor would not work reliably (#2406)
