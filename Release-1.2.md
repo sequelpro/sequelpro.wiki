@@ -10,3 +10,9 @@ Comment by @dog:
 > - saving export settings
 > - help for mysql datatypes
 > - determination of default charset/collation
+
+## ToDo
+
+#1972 - remove dependency on bundled zlib
+#2163 - remove debug code
+#2297 - remove debug code
