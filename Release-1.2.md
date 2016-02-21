@@ -13,6 +13,6 @@ Comment by @dog:
 
 ## ToDo
 
-#1972 - remove dependency on bundled zlib
-#2163 - remove debug code
-#2297 - remove debug code
+* #1972 - remove dependency on bundled lib
+* #2163 - remove debug code
+* #2297 - remove debug code
