@@ -13,4 +13,4 @@ Planning now. Work to begin as soon as 1.2 has shipped.
 
  * PostgreSQL support
  * Replace NSTableView with a custom view that behaves more like a spreadsheet - allow selecting individual cells/columns instead of rows
- * Refreshed Icon (perhaps replace butter with strawberries?)
+ * Refreshed Icon (perhaps replace butter with berries?)
