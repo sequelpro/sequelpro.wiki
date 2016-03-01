@@ -4,6 +4,12 @@ Sequel Pro 2.0
 
 Planning now. Work to begin after 1.2 has shipped.
 
+The connection overhaul will be done first, since it's required for most of the other features and will require a lot of testing by nightly build users.
+
+Then move on to PostgreSQL, since it will also require extensive testing.
+
+Other potential features and cosmetic changes will be developed while those two are receiving testing/bug fixes/etc.
+
 ### Definite Changes
 
  * UI refresh to bring inline with current standards
