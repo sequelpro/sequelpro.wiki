@@ -13,4 +13,6 @@ Planning now. Work to begin after 1.2 has shipped.
 
  * PostgreSQL support
  * Replace NSTableView with a custom view that behaves more like a spreadsheet - allow selecting individual cells/columns instead of rows
+ * Ability to compare table structure/data between two databases (perhaps a specially designed export format that can be opened in FileMerge?)
+ * Ability to sync two databases.
  * Refreshed Icon (perhaps replace butter with berries?)
