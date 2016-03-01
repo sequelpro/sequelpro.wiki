@@ -1,5 +1,3 @@
-Sequel Pro 2.0
-
 ### Schedule
 
 Planning now. Work to begin after 1.2 has shipped.
