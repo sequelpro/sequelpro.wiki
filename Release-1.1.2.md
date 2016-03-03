@@ -4,8 +4,8 @@ Bugfix release for 1.1.x, probably the last release compatible with 10.6 and 10.
 
 ## ToDo
 
-* merge in #2418
-* fix #2427
+* merge in #2418 (cannot fix, postponed to 1.2)
+* fix #2427 (cannot fix, postponed to 1.2)
 
 ## Done
 
