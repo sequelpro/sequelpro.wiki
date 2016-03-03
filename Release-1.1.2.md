@@ -11,4 +11,5 @@ Bugfix release for 1.1.x, probably the last release compatible with 10.6 and 10.
 
 ## Done
 
-* fix #2186
+* Fix an issue where Sequel Pro could randomly crash when checking connection health (#2186)
+* Fix an exception that could occur when trying to view a damaged table (no id)
