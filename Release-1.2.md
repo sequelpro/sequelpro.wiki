@@ -1,7 +1,8 @@
 # Overview
 
  * Minor features
- * Drop support for 10.6
+ * Compatibility with new versions of MySQL (especially user management)
+ * Likely the last release to support 10.6 and 10.7
  * Minor bugs too minor to be included in in 1.1.x
 
 Comment by @dog:
