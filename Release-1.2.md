@@ -8,7 +8,7 @@
 
 * #2163 - remove debug code
 * Check all open pull requests (some of them look like they should be merged in)
-* check if https://github.com/sequelpro/sequelpro/commit/faafa14b29d618a5342891214101da1bf2fbff80 causes a crash on 10.6
+* check if exporting with gzip compression is broken on 10.6 https://github.com/sequelpro/sequelpro/commit/faafa14b29d618a5342891214101da1bf2fbff80
 
 ## Done
 
