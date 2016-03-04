@@ -9,6 +9,7 @@
 * #1972 - remove dependency on bundled lib
 * #2163 - remove debug code
 * #2297 - remove debug code
+* Check all open pull requests (some of them look like they should be merged in)
 
 ## Done
 
