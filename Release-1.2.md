@@ -15,4 +15,4 @@
  * Export settings can now be saved/restored.
  * "Standard" connection type has been renamed to "TCP/IP"
  * User Management is now compatible with MySQL 5.7.6
- * Minor fixes and enhancements
+ * Other enhancements and fixes
