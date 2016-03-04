@@ -4,8 +4,7 @@ Bugfix release for 1.1.x
 
 ## ToDo
 
-* merge in #2418 (cannot fix, postponed to 1.2)
-* fix #2427 (cannot fix, postponed to 1.2)
+* https://github.com/sequelpro/sequelpro/issues/2435
 
 ## Done
 
