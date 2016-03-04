@@ -1,9 +1,8 @@
 # Overview
 
  * Minor features
- * Compatibility with new versions of MySQL (especially user management)
- * Likely the last release to support 10.6 and 10.7
- * Minor bugs too minor to be included in in 1.1.x
+ * Minor fixes
+ * 1.2.x is likely the last release to support 10.6 and 10.7
 
 Comment by @dog:
 
@@ -17,3 +16,9 @@ Comment by @dog:
 * #1972 - remove dependency on bundled lib
 * #2163 - remove debug code
 * #2297 - remove debug code
+
+## Done
+
+ * Add support for the `mysql://` URL protocol (https://github.com/sequelpro/sequelpro/issues/1681)
+ * User Management is now compatible with MySQL 5.7.6
+ * Minor fixes and enhancements
