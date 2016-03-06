@@ -6,7 +6,7 @@
 
 ## ToDo
 
-* #2163 - remove debug code
+* #2163 - remove debug code (we may need to leave the debug code on `master` but move from 1.2.x branch)
 * Check all open pull requests (some of them look like they should be merged in)
 * check if importing with gzip compression is working on 10.6 after it was broken attempting to fix https://github.com/sequelpro/sequelpro/issues/1972
 * all issues flagged for the 1.2 milestone
