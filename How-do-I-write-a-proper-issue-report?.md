@@ -23,7 +23,9 @@ Always include all of the following information:
 * How often does the issue occur?
 * Does the issue only occur with one MySQL server or is it reproducible with multiple servers?
 * For which connection types (Socket, TCP/IP, SSH+TCP/IP, SSL) does the issue occur? 
+* If this issue occurs shortly after updating Sequel Pro, check whether an older version is also affected.
 
 # What may be included
 * If you feel the issue is difficult to describe, use a [screen capture](https://support.apple.com/kb/ph5882).
 * If your issue relates to a certain table, SQL query, input file, etc. include the SQL or file in question. If you can't publicly share it, either use a censored example or [send us the file via e-mail](http://www.sequelpro.com/docs/Contact_the_developers).
+* For non-production databases you should always try out a recent [nightly build](http://nightly.sequelpro.com/) to check whether the issue has been fixed already.
