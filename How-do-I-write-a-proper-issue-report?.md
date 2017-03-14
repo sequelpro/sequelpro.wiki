@@ -1,6 +1,5 @@
 # Step Zero: Look for existing reports
 * Never create a bug report without looking for existing reports on the same issue first: https://github.com/sequelpro/sequelpro/issues
-* Make sure to remove the `is:open` from the search box. Issues may have been fixed, but not included in a release, yet.
 * Only search for whole words and try multiple variations. GitHub's search is rather free spirited.
 * Do *NOT* post "+1", "Me too!" or similar. Those messages go out to a lot of people via e-mail and apart from annoying everyone, they will **NOT** magically make a fix happen sooner.
 * Do not create duplicate issue reports on purpose.
