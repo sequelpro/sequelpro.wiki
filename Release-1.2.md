@@ -20,23 +20,22 @@ Total reports (1.1.2): 3485
 | `index 18446744073709551615 beyond bounds` … `SPProcessListController sheetDidEnd:returnCode:contextInfo:` | #2779 |    4 |
 
 ## Not fixed, known
-
 | Desc                                                                                                                   | Issue | Occ. |
 |------------------------------------------------------------------------------------------------------------------------|-------|-----:|
-| `NSRangeException` … `-[NSTableView _endMyEditing]` … `-[SPTableContent removeRowSheetDidEnd:returnCode:contextInfo:]` | #2768 |   51 |
-| `Calling -[SPDatabaseDocument dealloc] from a background thread is not supported!`                                     | #2431 |   31 |
-| ` at 0x0000000000000338`                                                                                               | #2258 |  150 |
 | `-[SPTableStructure(SPTableStructureDelegate) tableView:objectValueForTableColumn:row:] + 1947`                        | #2436 |  262 |
+| ` at 0x0000000000000338`                                                                                               | #2258 |  150 |
+| `Invalid parameter not satisfying: aString != nil` … `-[SPCustomQuery queryFavoritesHaveBeenUpdated:]`                 | #2266 |   74 |
+| ` closeEditSheet:]: unrecognized selector`                                                                             | #2460 |   67 |
+| `_isSearchingAsynchronousDocument]: unrecognized selector`                                                             | #2492 |   52 |
+| `NSRangeException` … `-[NSTableView _endMyEditing]` … `-[SPTableContent removeRowSheetDidEnd:returnCode:contextInfo:]` | #2768 |   51 |
+| `NSRangeException` … `-[SPTableContent removeRowSheetDidEnd:returnCode:contextInfo:]`                                  | #2768 |   51 |
+| `Calling -[SPDatabaseDocument dealloc] from a background thread is not supported!`                                     | #2431 |   31 |
+| `at 0x0000000000000350` … `Crashed:: SPConnectionController cancellation background disconnect`                        | #2417 |   26 |
+| `-[SPTableContent loadTableValues]` … `-[SPTableContent loadTableValues]`                                              | #2734 |   19 |
 | `ICU regular expression error #66321, U_REGEX_STACK_OVERFLOW` … `-[SPCustomQuery tableView:didClickTableColumn:]`      | #2767 |   13 |
 | `ICU regular expression error #66321, U_REGEX_STACK_OVERFLOW` … `-[SPCustomQuery queryRangeAtPosition:lookBehind:]`    | #2766 |   12 |
-| `_isSearchingAsynchronousDocument]: unrecognized selector`                                                             | #2492 |   52 |
-| `initWithString:]: nil argument` … `-[SPDatabaseDocument setConnection:]`                                              | #2769 |   10 |
-| `NSRangeException` … `-[SPTableContent removeRowSheetDidEnd:returnCode:contextInfo:]`                                  | #2768 |   51 |
-| `-[SPTableContent loadTableValues]` … `-[SPTableContent loadTableValues]`                                              | #2734 |   19 |
 | `Crashed` … `-[SPHistoryController restoreViewStates]`                                                                 | #2718 |   11 |
-| ` closeEditSheet:]: unrecognized selector`                                                                             | #2460 |   67 |
-| `at 0x0000000000000350` … `Crashed:: SPConnectionController cancellation background disconnect`                        | #2417 |   26 |
-| `Invalid parameter not satisfying: aString != nil` … `-[SPCustomQuery queryFavoritesHaveBeenUpdated:]`                 | #2266 |   74 |
+| `initWithString:]: nil argument` … `-[SPDatabaseDocument setConnection:]`                                              | #2769 |   10 |
 
 ## Invalid reports
 | Desc                      | Issue | Occ. |
