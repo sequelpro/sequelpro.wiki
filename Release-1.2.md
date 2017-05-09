@@ -24,7 +24,6 @@ Total 768 (22,5%)
 ## Not fixed, known
 | Desc                                                                                                                   | Issue | Occ. |
 |------------------------------------------------------------------------------------------------------------------------|-------|-----:|
-| `-[SPTableStructure(SPTableStructureDelegate) tableView:objectValueForTableColumn:row:] + 1947`                        | #2436 |  262 |
 | ` at 0x0000000000000338`                                                                                               | #2258 |  150 |
 | `Requested storage ` … ` beyond bounds` … `-[SPMySQLStreamingResultStore `                                             | #2726 |  108 |
 | `Invalid parameter not satisfying: aString != nil` … `-[SPCustomQuery queryFavoritesHaveBeenUpdated:]`                 | #2266 |   74 |
@@ -40,7 +39,7 @@ Total 768 (22,5%)
 | `Crashed` … `-[SPHistoryController restoreViewStates]`                                                                 | #2718 |   11 |
 | `initWithString:]: nil argument` … `-[SPDatabaseDocument setConnection:]`                                              | #2769 |   10 |
 
-Total 937 (27,4%)
+Total 675 (19,7%)
 
 ## Invalid reports
 | Desc                      | Issue | Occ. |
