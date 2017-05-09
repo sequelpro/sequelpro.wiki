@@ -1,8 +1,8 @@
 moved to: https://github.com/sequelpro/sequelpro/projects/2
 
 # Error Report stats for 1.1.2
-Date: 2017-05-09
-Total reports (1.1.2): 3485
+Date: 2017-05-09 \
+Total reports (1.1.2): 3485 (3419 valid, see below)
 
 ## Fixed in 1.2
 | Desc                                                                                                       | Issue | Occ. |
@@ -18,6 +18,8 @@ Total reports (1.1.2): 3485
 | `Non-Unicode event without Carbon EventRef` … `keyDown:]`                                                  | #2445 |   12 |
 | `-[NSMenuItem window]: unrecognized selector`                                                              | #2733 |    7 |
 | `index 18446744073709551615 beyond bounds` … `SPProcessListController sheetDidEnd:returnCode:contextInfo:` | #2779 |    4 |
+
+Total 768 (22,5%)
 
 ## Not fixed, known
 | Desc                                                                                                                   | Issue | Occ. |
@@ -36,6 +38,8 @@ Total reports (1.1.2): 3485
 | `ICU regular expression error #66321, U_REGEX_STACK_OVERFLOW` … `-[SPCustomQuery queryRangeAtPosition:lookBehind:]`    | #2766 |   12 |
 | `Crashed` … `-[SPHistoryController restoreViewStates]`                                                                 | #2718 |   11 |
 | `initWithString:]: nil argument` … `-[SPDatabaseDocument setConnection:]`                                              | #2769 |   10 |
+
+Total 829 (24%)
 
 ## Invalid reports
 | Desc                      | Issue | Occ. |
