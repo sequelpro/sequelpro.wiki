@@ -7,7 +7,7 @@ Total reports (1.1.2): 3485 (3419 valid, see below)
 ## Fixed in 1.2
 | Desc                                                                                                       | Issue | Occ. |
 |------------------------------------------------------------------------------------------------------------|-------|-----:|
-| `isNSString__` … `-[SPTableStructure(SPTableStructureDelegate) tableView:objectValueForTableColumn:row:]`  | #2436 |  236 |
+| `-[SPTableStructure(SPTableStructureDelegate) tableView:objectValueForTableColumn:row:] + 1947`            | #2436 |  262 |
 | `unloadedColumns not loaded!`                                                                              | #2163 |  156 |
 | `-[_NSInlineData isEqualToString:]: unrecognized selector` … `-[SPDatabaseDocument setDatabases:]`         | #2699 |  110 |
 | `headerToolTip` … `toolTipTimerFired`                                                                      | #2414 |   87 |
@@ -19,7 +19,7 @@ Total reports (1.1.2): 3485 (3419 valid, see below)
 | `-[NSMenuItem window]: unrecognized selector`                                                              | #2733 |    7 |
 | `index 18446744073709551615 beyond bounds` … `SPProcessListController sheetDidEnd:returnCode:contextInfo:` | #2779 |    4 |
 
-Total 768 (22,5%)
+Total 794 (23%)
 
 ## Not fixed, known
 | Desc                                                                                                                   | Issue | Occ. |
