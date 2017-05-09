@@ -13,13 +13,14 @@ Total reports (1.1.2): 3485 (3419 valid, see below)
 | `headerToolTip` … `toolTipTimerFired`                                                                      | #2414 |   87 |
 | `isEqualToString:]: unrecognized selector` … `-[SPTablesList updateTables:]`                               | #2606 |   77 |
 | `-[SPTablesList updateTables:] + 544`                                                                      | #2513 |   52 |
+| `was mutated while being enumerated.` … `-[SPDataImport importCSVFile:] + 7066`                            |     - |   37 |
 | `was mutated while being enumerated.` … `NSPopUpButtonCell` … `NSToolbarView`                              | #2754 |   13 |
 | `-[NSNull longLongValue]: unrecognized selector`                                                           | #2727 |   12 |
 | `Non-Unicode event without Carbon EventRef` … `keyDown:]`                                                  | #2445 |   12 |
 | `-[NSMenuItem window]: unrecognized selector`                                                              | #2733 |    7 |
 | `index 18446744073709551615 beyond bounds` … `SPProcessListController sheetDidEnd:returnCode:contextInfo:` | #2779 |    4 |
 
-Total 794 (23%)
+Total 831 (24,3%)
 
 ## Not fixed, known
 | Desc                                                                                                                   | Issue | Occ. |
