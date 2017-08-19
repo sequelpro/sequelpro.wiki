@@ -54,7 +54,29 @@ moved to: https://github.com/sequelpro/sequelpro/projects/2
 * When deleting an index that was being used by a foreign key, Sequel Pro did not give a proper explanation why both would have to be deleted. Sequel Pro also failed to correctly identified the related index when using compound indexes (#2811)
 * When ending a field edit by pressing cmd+R (reload) and the save operation failed with an error the UI would become stuck (#2816)
 * It may have not been possible to connect to some servers with SSL/TLS because of a mismatch in supported ciphers (#2854)
-
+* The message showing the custom query execution time has been rewritten to better reflect what it means (part of #264)
+* Added default socket locations for MariaDB from Macports (thanks to Sebastian Volland)
+* Fixed some issues when using Sequel Pro with MySQL 5.8 (thanks to Martin Kovachev) (#2606)
+* User Manager: When changing user permissions Sequel Pro will now only apply the changes instead of recreating the permissions (part of #2229)
+* Updated copyright years (thanks to James Brooks)
+* Made the detection of `max_allowed_packet` server variable more robust (issue with some MySQL forks)
+* SSH connections with passwords will not work when Sequel Pro was launched from Terminal. A warning about that will be shown now
+* Added support for JSON column type (MySQL 5.7+) (#2199)
+* Fixed a typo in exported process list (thanks to Quentin Mazars-Simon)
+* Updated Crash Reporter to use HTTPS (#2524)
+* Made the "Duplicate connection tab" feature more prominent (#2708)
+* Reduced the number of server roundtrips where it did not make sense to do them (#2306)
+* Improved performance for Bundle commands when having selected a database with lots of objects
+* When renaming or duplicating a database, Sequel Pro will now warn if it contains objects that are currently not supported by Sequel Pro (#1235)
+* Allow copying lines from Query Console by using drag and drop (part of #2749)
+* Some columns in Query Console can now be shown/hidden by right-clicking on the table header
+* Encrypted session files did not work on 10.6
+* Added support for showing import progress with BZ2 compressed files (thanks to Facundo Carreiro) (#2776)
+* Added the ability to edit and copy fields displayed as hex strings (thanks to Michael Heins) (#2795,#2807)
+* NULL values in columns with "Display Binary as Hex" enabled were highlighted in the wrong color
+* Updated `libmysqlclient` from 5.5.42 to 5.5.56
+* MariaDB 10.2.1+: When using `CHECK` constrains Sequel Pro would throw an exception (part of #2814)
+* Added a little popup explaining the data type's characteristics when choosing a column type
 
 # Error Report stats for 1.1.2
 Date: 2017-05-09 \
