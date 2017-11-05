@@ -3,7 +3,7 @@ Before Leopard OS X had no special support for SSH private keys. The `ssh-agent`
 
 # 10.5 - 10.11
 With Leopard Apple introduced Keychain integration for SSH private keys.
-This worked by modifying the `ssh-agent` binary: When a passphrase was requested, the agent would try to look up the file's passphrase in the user's Login keychain. If none was found it would present a little GUI dialog asking for the password:
+This worked by patching the `ssh-agent` binary: When a passphrase was requested, the agent would try to look up the file's passphrase in the user's "Login" keychain. If none was found it would present a little GUI dialog asking for the passphrase:
 ```
 +-------------------------------------------------+
 |  Enter your password for the SSH key "id_rsa".  |
@@ -47,14 +47,14 @@ For source code see (e.g. 10.11.6):
 * `/usr/bin/ssh-add`
 
 # 10.12+
-With Sierra Apple changed the implementation completely, probably in order to promote cloud keychains and/or sandboxing. The two critical parts are:
+With Sierra Apple changed the implementation completely, probably in order to promote cloud keychains and/or sandboxing. The two critical changes are:
 
-**First,** the `ssh-agent` binary no longer does keychain lookups. Instead this logic was moved to `ssh-add`. This means `ssh-add -A` has to be called now, to load all passphrases and private keys from keychain. Additionally the GUI dialog has been removed and macOS will fall back to a CLI prompt again, if no passphrase is found in keychain. 
+**First,** the `ssh-agent` binary no longer does keychain lookups. Instead this logic was moved to `ssh-add` and `ssh`. This means `ssh-add -A` has to be called now, to load all passphrases and private keys from keychain. Additionally the GUI dialog has been removed and macOS will fall back to a CLI prompt again, if no passphrase is found in keychain. 
 
 However, this time Apple opted to automatically store any valid passphrase in keychain if `ssh-add` was called with `-A` or `-K` arguments, **OR** `ssh` was called without disabling keychain integration (see below).
 
-**Second,** the "Login" keychain is no longer used, neither for lookup nor for storage. Apple now uses the "Local Items" keychain, which is a `sqlite3` database stored in `~/Library/Keychains/<machine uuid>/keychain-2.db`. This keychain format is completely different from the "old" keychains and used with Apple's .mac/MobileMe/iCloud "Cloud Keychain", i.e. cross-device synchronization.
-The the lookup now looks like this:
+**Second,** the "Login" keychain is no longer used, neither for lookup nor for storage. Apple now uses the "Local Items" keychain, which is a `sqlite3` database stored in `~/Library/Keychains/<machine uuid>/keychain-2.db`. This keychain format is completely different from the "old" keychains and is used with Apple's .mac/MobileMe/iCloud "Cloud Keychain", i.e. cross-device synchronization.
+The lookup now looks like this:
 ```objc
 NSDictionary	*searchQuery = @{
 	(id)kSecClass:           (id)kSecClassGenericPassword,
@@ -69,7 +69,7 @@ NSDictionary	*searchQuery = @{
 ret = SecItemCopyMatching((CFDictionaryRef)searchQuery, (CFTypeRef *)&passphraseData);
 ```
 
-As mentioned in multiple places, the previous default behavior (store passphrase only for current session) can be restored on 10.12+ by adding this configuration to the `~/.ssh/config` file:
+**Note 1:** As mentioned in multiple places, the previous default behavior (store passphrase only for current session) can be restored on 10.12+ by adding this configuration to the `~/.ssh/config` file:
 ```
 Host *
   UseKeychain no
@@ -88,3 +88,5 @@ Apple actually mentions the strange behavior of storing every passphrase in Keyc
         The argument must be ``yes'' or ``no''.
         The default is ``no''.
 ```
+
+**Note 2:** With sandboxing, all applications that wish to access the keychain item must have an entitlement for the keychain access group (in this case: `com.apple.ssh.passphrases`)
