@@ -1,5 +1,5 @@
 # Before 10.5
-Before Leopard OS X had no special support for SSH private keys. The `ssh-agent` and `ssh-add` utilities worked just like on other systems.
+Before Leopard, OS X had no special support for SSH private keys. The `ssh-agent` and `ssh-add` utilities worked just like on other systems.
 
 # 10.5 - 10.11
 With Leopard Apple introduced Keychain integration for SSH private keys.
