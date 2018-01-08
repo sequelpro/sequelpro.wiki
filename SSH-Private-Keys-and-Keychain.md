@@ -30,21 +30,21 @@ SecKeychainFindGenericPassword(
 );
 ```
 
-**Note 1:** The ssh agent would accept user preferences for domain `org.openbsd.openssh`:
-
-| Pref Key             | Type | Description                                                                          |
-|----------------------|------|--------------------------------------------------------------------------------------|
-| `KeychainIntegration`| BOOL | If set to `NO` would disable storing, reading, iterating and removing passphrases from Keychain |
-| `AskPassGUI`         | BOOL | If set to `NO` getting a passphrase from Keychain or user input would fail (but on start of the agent all passphrases present in Keychain would still be loaded!)            |
+> **Note 1:** The ssh agent would accept user preferences for domain `org.openbsd.openssh`:
+> 
+> | Pref Key             | Type | Description                                                                          |
+> |----------------------|------|--------------------------------------------------------------------------------------|
+> | `KeychainIntegration`| BOOL | If set to `NO` would disable storing, reading, iterating and removing passphrases from Keychain |
+> | `AskPassGUI`         | BOOL | If set to `NO` getting a passphrase from Keychain or user input would fail (but on start of the agent all passphrases present in Keychain would still be loaded!)            |
 
 For source code see (e.g. 10.11.6):
 * [keychain.c](https://opensource.apple.com/source/OpenSSH/OpenSSH-195.40.1/openssh/keychain.c.auto.html)
 * [ssh-agent.c](https://opensource.apple.com/source/OpenSSH/OpenSSH-195.40.1/openssh/ssh-agent.c.auto.html)
 
-**Note 2:** Keychain requires a list of applications which may access a keychain item. This was by default set to:
-* `/usr/bin/ssh`
-* `/usr/bin/ssh-agent`
-* `/usr/bin/ssh-add`
+> **Note 2:** Keychain requires a list of applications which may access a keychain item. This was by default set to:
+> * `/usr/bin/ssh`
+> * `/usr/bin/ssh-agent`
+> * `/usr/bin/ssh-add`
 
 # 10.12+
 With Sierra Apple changed the implementation completely, probably in order to promote cloud keychains and/or sandboxing. The two critical changes are:
@@ -69,12 +69,12 @@ NSDictionary	*searchQuery = @{
 ret = SecItemCopyMatching((CFDictionaryRef)searchQuery, (CFTypeRef *)&passphraseData);
 ```
 
-**Note 1:** As mentioned in multiple places, the previous default behavior (store passphrase only for current session) can be restored on 10.12+ by adding this configuration to the `~/.ssh/config` file:
-```
-Host *
-  UseKeychain no
-  AddKeysToAgent yes
-```
+> **Note 1:** As mentioned in multiple places, the previous default behavior (store passphrase only for current session) can be restored on 10.12+ by adding this configuration to the `~/.ssh/config` file:
+> ```
+> Host *
+>   UseKeychain no
+>   AddKeysToAgent yes
+> ```
 
 Apple actually mentions the strange behavior of storing every passphrase in Keychain without confirmation in the `ssh_config` manpage:
 
@@ -89,4 +89,4 @@ Apple actually mentions the strange behavior of storing every passphrase in Keyc
         The default is ``no''.
 ```
 
-**Note 2:** With sandboxing, all applications that wish to access the keychain item must have an entitlement for the keychain access group (in this case: `com.apple.ssh.passphrases`)
+> **Note 2:** With sandboxing, all applications that wish to access the keychain item must have an entitlement for the keychain access group (in this case: `com.apple.ssh.passphrases`)
