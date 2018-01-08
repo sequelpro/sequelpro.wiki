@@ -51,7 +51,9 @@ With Sierra Apple changed the implementation completely, probably in order to pr
 
 **First,** the `ssh-agent` binary no longer does keychain lookups. Instead this logic was moved to `ssh-add` and `ssh`. This means `ssh-add -A` has to be called now, to load all passphrases and private keys from keychain. Additionally the GUI dialog has been removed and macOS will fall back to a CLI prompt again, if no passphrase is found in keychain. 
 
-However, this time Apple opted to automatically store any valid passphrase in keychain if `ssh-add` was called with `-A` or `-K` arguments, **OR** `ssh` was called without disabling keychain integration (see below).
+However, this time Apple opted to automatically store any valid passphrase in keychain if 
+* `ssh-add` was called with `-A` or `-K` arguments, **OR** 
+* `ssh` was called without disabling keychain integration (see below).
 
 **Second,** the "Login" keychain is no longer used, neither for lookup nor for storage. Apple now uses the "Local Items" keychain, which is a `sqlite3` database stored in `~/Library/Keychains/<machine uuid>/keychain-2.db`. This keychain format is completely different from the "old" keychains and is used with Apple's .mac/MobileMe/iCloud "Cloud Keychain", i.e. cross-device synchronization.
 The lookup now looks like this:
