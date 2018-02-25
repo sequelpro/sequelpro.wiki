@@ -12,6 +12,7 @@ Always include all of the following information:
 * Your *exact* Sequel Pro Version (e.g. `1.1.2` or for nightly builds `4703 (27459a4)`)
 * The *exact* MySQL server Version (if possible, go to *Database > Show Server Variables*, search for `version` and post all of the results)
 * For crashes and exceptions include the full **crash report** or **exception report**
+* Otherwise include the full error message
 * For hangs/freezes (beachballing) include a sample report:
  * Open *Activity Monitor.app*
  * Select Sequel Pro in the list
