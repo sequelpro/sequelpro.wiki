@@ -14,10 +14,10 @@ Always include all of the following information:
 * For crashes and exceptions include the full **crash report** or **exception report**
 * Otherwise include the full error message
 * For hangs/freezes (beachballing) include a sample report:
- * Open *Activity Monitor.app*
- * Select Sequel Pro in the list
- * Go to *View > Sample Application*
- * When done select "Text" from the *View:* dropdown and add the result to the issue report 
+  * Open *Activity Monitor.app*
+  * Select Sequel Pro in the list
+  * Go to *View > Sample Application*
+  * When done select "Text" from the *View:* dropdown and add the result to the issue report 
 * Go to `Console.app` and use the search field to look for any messages from Sequel Pro from around the time when the issue occurred
 * A **step by step** explanation of what to do, in order to reproduce the issue.
 * How often does the issue occur?
